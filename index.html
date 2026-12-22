@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
   <title>Calculator</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <!-- <script src="script.js" defer></script> -->
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="calculator">
-    <div class="display"></div>
+  <div id="calculator">
+    <div id="display"></div>
     <!-- <input type="text" class="display" disabled /> -->
     <!-- <div class="operation"></div> -->
-    <div class="calculator-keys">
+    <div id="calculator-keys">
       <button class="clear function" value="Escape">AC</button>
       <button class="function" value="sign">+/-</button>
       <button class="function" value="percent">%</button>
