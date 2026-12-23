@@ -5,7 +5,7 @@ const calculator = {
   operator: null
 }
 
-const inputNumber = number => {
+const inputNumber = (number) => {
   const { displayValue, waitingForSecondOperand } = calculator
 
   if (waitingForSecondOperand) {
@@ -24,7 +24,7 @@ const inputNumber = number => {
   }
 }
 
-const inputDecimal = dot => {
+const inputDecimal = (dot) => {
   if (calculator.waitingForSecondOperand) {
     calculator.displayValue = '0.'
     calculator.waitingForSecondOperand = false
@@ -36,7 +36,7 @@ const inputDecimal = dot => {
   }
 }
 
-const handleOperator = nextOperator => {
+const handleOperator = (nextOperator) => {
   const { firstOperand, displayValue, operator } = calculator
   const inputValue = parseFloat(displayValue)
 
@@ -110,13 +110,13 @@ const handlePercent = () => {
 }
 
 const updateDisplay = () => {
-  const display = document.querySelector('.display')
+  const display = document.getElementById('display')
   display.textContent = calculator.displayValue
 }
 
-updateDisplay()
+// updateDisplay()
 
-const inputKey = key => {
+const inputKey = (key) => {
   const { value } = key
 
   switch (value) {
@@ -149,7 +149,7 @@ const inputKey = key => {
   updateDisplay()
 }
 
-const keys = document.querySelector('.calculator-keys')
+const keys = document.getElementById('calculator-keys')
 keys.addEventListener('click', e => {
   const { target } = e
   if (!target.matches('button')) return
