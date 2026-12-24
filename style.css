@@ -6,7 +6,7 @@
 
 html, body {
   overscroll-behavior: none;
-  touch-action: none;
+  /* touch-action: none; */
   -webkit-user-select: none; /* Safari / iOS */
   user-select: none;
   -webkit-touch-callout: none; /* iOS long-press callout */
@@ -27,7 +27,7 @@ html, body {
 #display-container {
   flex-grow: 1;
   border-color: black;
-  background-color: #4f4e4e;
+  background-color: #000;
   display: flex;
   justify-content: flex-end;
   align-items: flex-end;
@@ -38,7 +38,7 @@ html, body {
   font-size: 4.5em;
   font-weight: 200;
   padding: 10px;
-  touch-action: none;
+  /* touch-action: none; */
 }
 
 #calculator-keys {
@@ -49,11 +49,11 @@ html, body {
 }
 
 .function {
-  background-color: rgb(91, 91, 91);
+  background-color: rgb(82, 82, 82);
 }
 
 .function:active {
-  background-color: grey;
+  background-color: rgb(100, 100, 100);
 }
 
 .operator {
@@ -65,11 +65,11 @@ html, body {
 }
 
 .number, .decimal {
-  background-color: grey;
+  background-color: rgb(52, 52, 52);
 }
 
 .number:active, .decimal:active {
-  background-color: lightgrey;
+  background-color: rgb(70, 70, 70);
 }
 
 #equals:active {
